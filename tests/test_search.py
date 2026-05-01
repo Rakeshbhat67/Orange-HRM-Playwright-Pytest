@@ -17,3 +17,4 @@ def test_search(page):
     
     assert search.verify_search_element()
     search.search(data["Pannel_search"]["search1"])
+    print("Search for 'Admin' executed successfully.")
