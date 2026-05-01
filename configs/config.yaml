@@ -1,0 +1,4 @@
+# configs/config.yaml
+base_url: "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login"
+browser: "chromium"
+
