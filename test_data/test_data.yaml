@@ -4,3 +4,10 @@ login:
 
 Pannel_search:
   search1: "Admin"
+
+System_user:
+  username : "Admin"
+  userrole1 : "Admin"
+  userrole2 : "ESS"
+  Status1 : "Enabled"
+  Status2 : "Disabled"
