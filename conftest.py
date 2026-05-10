@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 def page():
     with sync_playwright() as p:
         browser = p.chromium.launch(
-            headless=False,
+            headless=True,
             slow_mo=500
             )
         context = browser.new_context(
