@@ -11,3 +11,7 @@ System_user:
   userrole2 : "ESS"
   Status1 : "Enabled"
   Status2 : "Disabled"
+
+Invalid_login:
+  username: "InvalidAdmin"
+  password: "admin1234"
