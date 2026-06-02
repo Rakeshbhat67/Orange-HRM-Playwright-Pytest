@@ -3,10 +3,12 @@ class SearchPage:
         self.page = page
         self.search_panel = "//input[@placeholder='Search']"
         self.admin_click = "//span[normalize-space()='Admin']"
+        self.user_search = "//button[@type='submit']"
         
     def search(self,srh):
         self.page.fill(self.search_panel, srh)
         self.page.click(self.admin_click)
+        self.page.click(self.user_search)
         
     def verify_search_element(self):
         self.page.wait_for_selector(self.search_panel)
